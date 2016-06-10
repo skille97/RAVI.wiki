@@ -1,5 +1,5 @@
-* Lave en tabel
-* Skrive i kollener
+* Lave en tabel 
+* Skrive i kollener 
 * General kollone
-* Real time updating
+* Real time updating 
 * Flytte på kolloner
